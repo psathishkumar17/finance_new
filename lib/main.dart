@@ -1,4 +1,5 @@
-import 'package:finance_care/home.dart';
+//import 'package:finance_care/home.dart';
+import 'package:finance_new/home.dart';
 import 'package:flutter/material.dart';
 void main(){
   runApp(const Myapp());
